@@ -4,3 +4,11 @@ __pycache__/
 desktop.ini
 gprofile/
 inspect/
+
+# data and secrets: never commit
+.env
+*.db
+*.sqlite
+*.sqlite3
+*.xlsx
+*.csv
